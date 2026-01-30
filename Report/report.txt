@@ -1,0 +1,48 @@
+Student Performance Analysis Report
+1. Introduction
+
+This report analyzes student exam performance to understand how demographic and
+educational factors affect academic outcomes in math, reading, and writing.
+
+2. Dataset Overview
+
+The dataset contains student-level data including gender, parental education,
+lunch type, test preparation status, and exam scores across three subjects.
+    * Total Records: ~1000
+    * No critical missing values
+    * Mix of categorical and numerical features
+
+3. Data Cleaning & Preparation
+
+* Verified absence of missing values
+* Removed duplicate records
+* Converted score columns to numeric format
+* Encoded categorical variables for analysis
+
+4. Exploratory Data Analysis
+4.1 Score Distribution
+
+Score distributions show normal-like patterns with moderate variance across subjects.
+
+4.2 Gender-Based Performance
+
+Average scores vary slightly by gender and subject, indicating subject-specific
+performance differences rather than a universal trend.
+
+4.3 Correlation Analysis
+
+Strong positive correlations exist between all three exam scores, especially between
+reading and writing.
+
+5. Key Findings
+
+* Subject scores are highly interrelated
+* Parental education level shows weak to moderate correlation
+* Gender alone is not a strong predictor of performance
+* Reading and writing skills develop in tandem
+
+6. Conclusion
+
+Academic performance is driven more by learning patterns across subjects than
+by demographic characteristics. Educational strategies should focus on improving
+core literacy skills to enhance overall outcomes.
